@@ -2,71 +2,7 @@
 
 A comprehensive AI-powered SaaS application that provides multiple AI services including content generation, image processing, and professional tools. Built with modern technologies and designed for scalability.
 
-## 📸 Screenshots
 
-### 🏠 Home Page
-![Home Page](./screenshots/Home.png)
-- Landing page with hero section
-- Feature highlights and pricing overview
-- Clean, modern design with gradient backgrounds
-
-### 📊 Dashboard
-![Dashboard](./screenshots/dashboard.png)
-- User statistics and metrics
-- Recent creations with accordion-style expansion
-- Plan status indicator (Free/Premium)
-- Copy/download buttons for all creations
-- Quick access to previous work
-
-### ✍️ AI Article Writer
-![AI Article Writer](./screenshots/article.png)
-- Topic input with length selection
-- Real-time generation with loading states
-- Markdown-formatted output with copy functionality
-- One-click copy button for easy sharing
-
-### 🏷️ Blog Title Generator
-![Blog Title Generator](./screenshots/blog_title.png)
-- Category and keyword-based generation
-- Multiple title suggestions
-- Industry-specific optimization
-- Copy functionality for generated titles
-
-### 🎨 AI Image Generator (Premium)
-![AI Image Generator](./screenshots/image_generation.png)
-- Text-to-image generation with style options
-- High-quality AI-generated artwork
-- Public/private publishing options
-- Direct download functionality
-
-### 🖼️ Background Removal (Premium)
-![Background Removal](./screenshots/remove_background.png)
-- Professional background removal tool
-- Drag-and-drop file upload
-- Instant processing and download
-- High-quality output with transparency
-
-### ✂️ Object Removal (Premium)
-![Object Removal](./screenshots/remove_object.png)
-- Smart object detection and removal
-- Natural background filling
-- Professional editing capabilities
-- Download processed images instantly
-
-### 📄 Resume Review (Premium)
-![Resume Review](./screenshots/resume_review.png)
-- AI-powered resume analysis
-- Detailed feedback and suggestions
-- Professional improvement recommendations
-- Copy analysis results for reference
-
-### 🌟 Community Gallery
-![Community Gallery](./screenshots/community.png)
-- Published AI creations showcase
-- Like/unlike functionality with animations
-- Instagram-style interactions
-- Copy prompts and download images
-- Expandable prompt descriptions
 
 ## 🛠️ Technologies Used
 
@@ -346,24 +282,13 @@ easyprompt-app/
 4. Push to the branch
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
-**Ajay Sapkal**
-- GitHub: [@Ajay-Sapkal](https://github.com/Ajay-Sapkal)
-- Project: [EasyPrompt App](https://github.com/Ajay-Sapkal/easyprompt-app)
+**Dhruv Gupta**
+- GitHub: [@Dhruv-Gupta](https://github.com/dhruv-gupta-codes)
+- Project: [Quick-Ai](https://github.com/dhruv-gupta-codes/Ai-SaaS-App)
 
-## 🙏 Acknowledgments
 
-- Google Gemini for AI text generation
-- ClipDrop for AI image generation
-- Cloudinary for image processing
-- Clerk for authentication services
-- The open-source community for amazing tools
 
----
 
-*Built with ❤️ using modern web technologies*
